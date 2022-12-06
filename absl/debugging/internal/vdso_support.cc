@@ -38,7 +38,7 @@
 #define ABSL_HAVE_GETAUXVAL
 #endif
 
-#ifdef ABSL_HAVE_GETAUXVAL
+#ifdef ABSL_HAVE_GETAUXVAL || defined(__sun)
 #include <sys/auxv.h>
 #endif
 
@@ -59,6 +59,9 @@ using Elf64_auxv_t = Aux64Info;
 using Elf64_auxv_t = Elf64_Auxinfo;
 #endif
 using Elf32_auxv_t = Elf32_Auxinfo;
+#endif
+#if defined(__sun)
+using Elf64_auxv_t = auxv_t;
 #endif
 
 namespace absl {
