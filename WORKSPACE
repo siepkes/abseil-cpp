@@ -55,8 +55,8 @@ http_archive(
 
 # Bazel platform rules.
 http_archive(
-    name = "platforms",  # 2022-11-09T19:18:22Z
-    sha256 = "b4a3b45dc4202e2b3e34e3bc49d2b5b37295fc23ea58d88fb9e01f3642ad9b55",
-    strip_prefix = "platforms-3fbc687756043fb58a407c2ea8c944bc2fe1d922",
-    urls = ["https://github.com/bazelbuild/platforms/archive/3fbc687756043fb58a407c2ea8c944bc2fe1d922.zip"],
+    name = "platforms",
+    sha256 = "b2adb960759a3dc93505953357109d78503b0bd9",
+    strip_prefix = "platforms-b2adb960759a3dc93505953357109d78503b0bd9",
+    urls = ["https://github.com/siepkes/platforms/archive/b2adb960759a3dc93505953357109d78503b0bd9.zip"],
 )
