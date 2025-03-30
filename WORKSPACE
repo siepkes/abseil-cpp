@@ -55,9 +55,9 @@ http_archive(
 # Bazel platform rules.
 http_archive(
     name = "platforms",
-    urls = [
-        "https://mirror.bazel.build/github.com/bazelbuild/platforms/releases/download/0.0.10/platforms-0.0.10.tar.gz",
-        "https://github.com/bazelbuild/platforms/releases/download/0.0.10/platforms-0.0.10.tar.gz",
-    ],
-    sha256 = "218efe8ee736d26a3572663b374a253c012b716d8af0c07e842e82f238a0a7ee",
+    sha256 = "b2adb960759a3dc93505953357109d78503b0bd9",
+    strip_prefix = "platforms-b2adb960759a3dc93505953357109d78503b0bd9",
+    urls = ["https://github.com/siepkes/platforms/archive/b2adb960759a3dc93505953357109d78503b0bd9.zip"],
 )
+# This nonsesense comments needs to be here otherwise Bazel can't apply the patch.
+# See: https://github.com/bazelbuild/bazel/issues/17376
